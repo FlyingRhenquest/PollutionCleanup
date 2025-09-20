@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <packageId>FlyingRhenquest.Rimworld.PollutionCleanup</packageId>
+  <name>Pollution Cleanup</name>
+  <author>Bruce Ide</author>
+  <supportedVersions>
+    <li>1.6</li>
+  </supportedVersions>
+  <description>
+    This mod adds improved and advanced versions
+    of cleansweeper mechs and wastepack atomizers,
+    as well as a gravship scenario intended to
+    be played on peaceful mode. The atomizers and
+    updated cleansweepers are unlocked through
+    research projects. The atomizers will show
+    up in the "Biotech" tab after being researched.
+    The cleansweepers will show up as recipes in the
+    regular mech gestator after they have been
+    researched.
+  </description>
+  <forceLoadAfter>
+    <li>Ludeon.RimWorld.Biotech</li>
+    <li>Ludeon.RimWorld.Odyssey</li>
+  </forceLoadAfter>
+</ModMetaData>

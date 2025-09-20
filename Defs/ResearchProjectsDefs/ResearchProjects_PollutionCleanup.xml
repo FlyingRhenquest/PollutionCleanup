@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <ResearchProjectDef>
+    <defName>FrImprovedCleansweeper</defName>
+    <label>Improved Cleansweepers</label>
+    <researchViewX>10</researchViewX>
+    <researchViewY>6.00</researchViewY>
+    <description>Build an improved cleansweeper with a faster cleaning speed.</description>
+    <baseCost>1000</baseCost>
+    <prerequisites>
+      <li>BasicMechtech</li>
+    </prerequisites>
+  </ResearchProjectDef>
+
+    <ResearchProjectDef>
+    <defName>FrAdvancedCleansweeper</defName>
+    <label>Advanced Cleansweepers</label>
+    <researchViewX>11.00</researchViewX>
+    <researchViewY>6</researchViewY>
+    <description>Build an advanced cleansweeper with a very fast cleaning speed.</description>
+    <baseCost>1000</baseCost>
+    <prerequisites>
+      <li>FrImprovedCleansweeper</li>
+    </prerequisites>
+  </ResearchProjectDef>
+    
+  <ResearchProjectDef>
+    <defName>FrImprovedWastepackAtomizer</defName>
+    <label>Improved Wastepack Atomizer</label>
+    <description>Build a reduced-power, increased speed wastepack atomizer.</description>
+    <baseCost>8000</baseCost>
+    <researchViewX>20.00</researchViewX>
+    <researchViewY>2.40</researchViewY>
+    <techLevel>Industrial</techLevel>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <requiredResearchFacilities>
+      <li>MultiAnalyzer</li>
+    </requiredResearchFacilities>
+    <prerequisites>
+      <li>WastepackAtomizer</li>
+    </prerequisites>
+  </ResearchProjectDef>
+
+  <ResearchProjectDef>
+    <defName>FrAdvancedWastepackAtomizer</defName>
+    <label>Advanced Wastepack Atomizer</label>
+    <description>Build a much improved wastepack atomizer.</description>
+    <baseCost>8000</baseCost>
+    <researchViewX>21.00</researchViewX>
+    <researchViewY>2.40</researchViewY>
+    <techLevel>Industrial</techLevel>
+    <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+    <requiredResearchFacilities>
+      <li>MultiAnalyzer</li>
+    </requiredResearchFacilities>
+    <prerequisites>
+      <li>FrImprovedWastepackAtomizer</li>
+    </prerequisites>
+  </ResearchProjectDef>
+    
+</Defs>

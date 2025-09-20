@@ -1,0 +1,238 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+
+<Defs>
+
+  <ScenarioDef ParentName="ScenarioBase">
+    <defName>PollutionCleanupShip</defName>
+    <label>Pollution Cleanup (Gravship Version)</label>
+    <description>Seems like Humanity can't go anywhere without leaving a huge mess. If only someone would clean all that up! Whoops! You just voluteered! Fortunately you're well-funded. The local Orbital Alliance was quite happy to set you up with a gravship and some parts to start customizing it. You even got a few organs to help your crew survive the toxic environment while you work.\n\nNote: This scenario is designed to play on Peaceful and is pretty generous with the equipment so you can get started quickly and play a fairly non-murdery game.</description>
+    <scenario>
+      <summary>Six guys and a gravship, cleaning up the worlds.</summary>
+      <playerFaction>
+	<factionDef>GravshipCrew</factionDef>
+      </playerFaction>
+      <parts>
+	<li Class="ScenPart_PlanetLayer">
+	  <def>PlanetLayer</def>
+	  <layer>Orbit</layer>
+	  <settingsDef>Orbit</settingsDef>
+	  <hide>True</hide>
+	  <tag>Orbit</tag>
+	  <connections>
+	    <li>
+	      <tag>Surface</tag>
+	      <zoomMode>ZoomIn</zoomMode>
+	    </li>
+	  </connections>
+	</li>
+	<li Class="ScenPart_ConfigPage_ConfigureStartingPawns">
+	  <def>ConfigPage_ConfigureStartingPawns</def>
+	<pawnChoiceCount>6</pawnChoiceCount>
+	<pawnCount>6</pawnCount>
+	</li>
+	<li Class="ScenPart_PlayerPawnsArriveMethod">
+	  <def>PlayerPawnsArriveMethod</def>
+	<method>Gravship</method>
+	</li>
+	<li Class="ScenPart_GameStartDialog">
+	  <def>GameStartDialog</def>
+	  <text>Time to start cleaning this up!</text>
+	  <textKey>GameStartDialog</textKey>
+	  <closeSound>GameStartSting</closeSound>
+	</li>	
+	<li Class="ScenPart_StartingThing_Defined">
+	  <def>StartingThing_Defined</def>
+	  <thingDef>Silver</thingDef>
+	  <count>1000</count>
+	</li>
+	<li Class="ScenPart_StartingThing_Defined">
+	  <def>StartingThing_Defined</def>
+	  <thingDef>MealSurvivalPack</thingDef>
+	<count>200</count>
+	</li>
+	<li Class="ScenPart_StartingThing_Defined">
+	  <def>StartingThing_Defined</def>
+	  <thingDef>ComponentIndustrial</thingDef>
+	  <count>350</count>
+	</li>
+	<li Class="ScenPart_StartingThing_Defined">
+	  <def>StartingThing_Defined</def>
+	  <thingDef>MedicineIndustrial</thingDef>
+	  <count>50</count>
+	</li>
+	<li Class="ScenPart_StartingThing_Defined">
+	  <def>StartingThing_Defined</def>
+	  <thingDef>GravlitePanel</thingDef>
+	  <count>2000</count>
+	</li>
+	<li Class="ScenPart_DisableIncident">
+	  <def>DisableIncident</def>
+	<incident>Disease_FibrousMechanites</incident>
+	</li>
+	<li Class="ScenPart_DisableIncident">
+	  <def>DisableIncident</def>
+	  <incident>Disease_SensoryMechanites</incident>
+	</li>
+	<li Class="ScenPart_DisableIncident">
+	  <def>DisableIncident</def>
+	  <incident>Disease_OrganDecay</incident>
+	</li>
+	<li Class="ScenPart_DisableIncident">
+	  <def>DisableIncident</def>
+	  <incident>PsychicSoothe</incident>
+	</li>
+	<li Class="ScenPart_DisableIncident">
+	  <def>DisableIncident</def>
+	  <incident>PsychicDrone</incident>
+	</li>
+	<li Class="ScenPart_DisableIncident">
+	  <def>DisableIncident</def>
+	  <incident>HeatWave</incident>
+	</li>
+	<li Class="ScenPart_DisableIncident">
+	  <def>DisableIncident</def>
+	  <incident>ColdSnap</incident>
+	</li>
+	<li Class="ScenPart_DisableIncident">
+	  <def>DisableIncident</def>
+	  <incident>Flashstorm</incident>
+	</li>
+	<li Class="ScenPart_DisableIncident">
+	  <def>DisableIncident</def>
+	  <incident>CropBlight</incident>
+	</li>
+	<li Class="ScenPart_DisableIncident">
+	  <def>DisableIncident</def>
+	  <incident>ShortCircuit</incident>
+	</li>
+	<li Class="ScenPart_DisableIncident">
+	  <def>DisableIncident</def>
+	  <incident>Eclipse</incident>
+	</li>
+	<li Class="ScenPart_DisableIncident">
+	  <def>DisableIncident</def>
+	  <incident>SolarFlare</incident>
+	</li>
+	<li Class="ScenPart_DisableIncident">
+	  <def>DisableIncident</def>
+	  <incident>WandererJoinAbasia</incident>
+	</li>
+	<li Class="ScenPart_DisableIncident">
+	  <def>DisableIncident</def>
+	  <incident>Disease_Abasia</incident>
+	</li>
+	<li Class="ScenPart_DisableIncident">
+	  <def>DisableIncident</def>
+	  <incident>Disease_BloodRot</incident>
+	</li>
+	<li Class="ScenPart_DisableIncident">
+	  <def>DisableIncident</def>
+	  <incident>Drought</incident>
+	</li>
+	<li Class="ScenPart_StartingResearch">
+	  <def>StartingResearch</def>
+	  <project>BasicGravtech</project>
+	</li>
+	<li Class="ScenPart_StartingResearch">
+	  <def>StartingResearch</def>
+	  <project>BasicMechtech</project>
+	</li>
+	<li Class="ScenPart_DisableIncident">
+	  <def>DisableIncident</def>
+	  <incident>Disease_Flu</incident>
+	</li>
+	<li Class="ScenPart_DisableIncident">
+	  <def>DisableIncident</def>
+	  <incident>Disease_AnimalFlu</incident>
+	</li>
+	<li Class="ScenPart_DisableIncident">
+	  <def>DisableIncident</def>
+	  <incident>Disease_AnimalPlague</incident>
+	</li>
+	<li Class="ScenPart_DisableIncident">
+	  <def>DisableIncident</def>
+	  <incident>ToxicFallout</incident>
+	</li>
+	<li Class="ScenPart_DisableIncident">
+	  <def>DisableIncident</def>
+	  <incident>VolcanicWinter</incident>
+	</li>
+	<li Class="ScenPart_StartingResearch">
+	  <def>StartingResearch</def>
+	  <project>SolarPanels</project>
+	</li>
+	<li Class="ScenPart_StartingResearch">
+	  <def>StartingResearch</def>
+	  <project>Batteries</project>
+	</li>
+	<li Class="ScenPart_DisableIncident">
+	  <def>DisableIncident</def>
+	  <incident>Disease_MuscleParasites</incident>
+	</li>
+	<li Class="ScenPart_StartingThing_Defined">
+	  <def>StartingThing_Defined</def>
+	  <thingDef>Gravcore</thingDef>
+	  <count>2</count>
+	</li>
+	<li Class="ScenPart_ScatterThingsNearPlayerStart">
+	  <def>ScatterThingsNearPlayerStart</def>
+	  <thingDef>Steel</thingDef>
+	  <count>500</count>
+	  <allowRoofed>True</allowRoofed>
+	</li>
+	<li Class="ScenPart_StartingThing_Defined">
+	  <def>StartingThing_Defined</def>
+	  <thingDef>Mechlink</thingDef>
+	  <count>2</count>
+	</li>
+	<li Class="ScenPart_StartingThing_Defined">
+	  <def>StartingThing_Defined</def>
+	  <thingDef>PoluxSeed</thingDef>
+	  <count>5</count>
+	</li>
+	<li Class="ScenPart_StartingThing_Defined">
+	  <def>StartingThing_Defined</def>
+	  <thingDef>ArcheanSeed</thingDef>
+	  <count>2</count>
+	</li>
+	<li Class="ScenPart_StartingThing_Defined">
+	  <def>StartingThing_Defined</def>
+	  <thingDef>DetoxifierLung</thingDef>
+	  <count>12</count>
+	</li>
+	<li Class="ScenPart_StartingThing_Defined">
+	  <def>StartingThing_Defined</def>
+	  <thingDef>SignalChip</thingDef>
+	  <count>1</count>
+	</li>
+	<li Class="ScenPart_StartingThing_Defined">
+	  <def>StartingThing_Defined</def>
+	  <thingDef>PowerfocusChip</thingDef>
+	  <count>1</count>
+	</li>
+	<li Class="ScenPart_StartingThing_Defined">
+	  <def>StartingThing_Defined</def>
+	  <thingDef>NanostructuringChip</thingDef>
+	  <count>32</count>
+	</li>
+	<li Class="ScenPart_DisableIncident">
+	  <def>DisableIncident</def>
+	  <incident>SelfTame</incident>
+	</li>
+	<li Class="ScenPart_DisableIncident">
+	  <def>DisableIncident</def>
+	  <incident>AnimalInsanitySingle</incident>
+	</li>
+	<li Class="ScenPart_DisableIncident">
+	  <def>DisableIncident</def>
+	  <incident>MeteoriteImpact</incident>
+	</li>
+	<li Class="ScenPart_DisableIncident">
+	  <def>DisableIncident</def>
+	  <incident>AnimalInsanityMass</incident>
+	</li>
+      </parts>
+    </scenario>
+  </ScenarioDef>
+
+</Defs>

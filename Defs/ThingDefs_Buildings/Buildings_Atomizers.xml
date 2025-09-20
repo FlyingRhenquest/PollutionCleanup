@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+  
+  <ThingDef Name="FRWastepackAtomizer" ParentName="BuildingBase">
+    <defName>FRWastepackAtomizer</defName>
+    <label>wastepack atomizer</label>
+    <description>A glittertech device that deconstructs toxic wastepacks into inert gases using advanced molecular processes. The process requires considerable amounts of power.</description>
+    <thingClass>Building_WastepackAtomizer</thingClass>
+    <drawerType>MapMeshAndRealTime</drawerType>
+    <tickerType>Normal</tickerType>
+    <graphicData>
+      <texPath>Things/Building/Misc/WastepackAtomizer</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(3,2)</drawSize>
+      <shadowData>
+        <volume>(3, 0.35, 2)</volume>
+      </shadowData>
+    </graphicData>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <canOverlapZones>false</canOverlapZones>
+    <pathCost>42</pathCost>
+    <blockWind>true</blockWind>
+    <fillPercent>0.5</fillPercent>
+    <building>
+      <buildingTags>
+        <li>Biotech</li>
+      </buildingTags>
+      <ai_chillDestination>false</ai_chillDestination>
+      <wastepackAtomizerBottomGraphic>
+        <texPath>Things/Building/Misc/WastepackAtomizer_BottomLayer</texPath>
+        <graphicClass>Graphic_Multi</graphicClass>
+        <drawSize>(3,2)</drawSize>
+      </wastepackAtomizerBottomGraphic>
+      <wastepackAtomizerWindowGraphic>
+        <texPath>Things/Building/Misc/WastepackAtomizerWindow</texPath>
+        <graphicClass>Graphic_Multi</graphicClass>
+        <drawSize>(3,2)</drawSize>
+      </wastepackAtomizerWindowGraphic>
+      <wastepackAtomizerOperationEffecter>WastepackAtomizer_Operating</wastepackAtomizerOperationEffecter>
+    </building>
+    <designationCategory>Biotech</designationCategory>
+    <statBases>
+      <MaxHitPoints>500</MaxHitPoints>
+      <WorkToBuild>30000</WorkToBuild>
+      <Mass>80</Mass>
+      <Flammability>0.5</Flammability>
+    </statBases>
+    <comps>
+      <li Class="CompProperties_Flickable"/>
+    </comps>
+    <size>(3,2)</size>
+    <costList>
+      <Steel>200</Steel>
+      <Plasteel>50</Plasteel>
+      <NanostructuringChip>1</NanostructuringChip>
+    </costList>
+    <resourcesFractionWhenDeconstructed>1</resourcesFractionWhenDeconstructed>
+    <researchPrerequisites>
+      <li>WastepackAtomizer</li>
+    </researchPrerequisites>
+    <constructionSkillPrerequisite>8</constructionSkillPrerequisite>
+  </ThingDef>
+
+  <ThingDef Name="FRBuildingImprovedWastepackAtomizer" ParentName="FRWastepackAtomizer">
+    <defName>FRImprovedWastepackAtomizer></defName>
+    <label>Improved Wastepack Atomizer</label>
+    <description>An improved wastepack atomizer with a lower power draw and a faster atomization time.</description>
+    <thingClass>Building_WastepackAtomizer</thingClass>
+    <costList>
+      <Steel>200</Steel>
+      <Plasteel>100</Plasteel>
+      <NanostructuringChip>1</NanostructuringChip>
+      <ComponentSpacer>1</ComponentSpacer>
+    </costList>
+    <researchPrerequisites>
+      <li>FrImprovedWastepackAtomizer</li>
+    </researchPrerequisites>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+	<basePowerConsumption>200</basePowerConsumption>
+      </li>
+      <li Class="CompProperties_Atomizer">
+	<thingDef>Wastepack</thingDef>
+	<stackLimit>15</stackLimit>
+	<drawContainedThing>false</drawContainedThing>
+	<ticksPerAtomize>15000</ticksPerAtomize>
+	<resolveEffecter>AtomizerResolve</resolveEffecter>
+        <workingEffecter>WastepackAtomizer_Working</workingEffecter>
+        <materialsAddedSound>WastepackAtomizer_MaterialInserted</materialsAddedSound>
+        <contentsDrawOffset>(0.05, 0, 0.2)</contentsDrawOffset>
+      </li>
+    </comps>
+  </ThingDef>
+
+  <ThingDef name="FRBuildingAdvancedWastepackAtomizer" ParentName="FRWastepackAtomizer">
+    <defName>FRAdvancedWastepackAtomizer></defName>
+    <size>(1,1)</size>
+    <label>Advanced Wastepack Atomizer</label>
+    <description>An advanced wastepack atomizer with a smaller footprint, much lower power draw and a much faster atomization time.</description>
+    <thingClass>Building_WastepackAtomizer</thingClass>
+    <researchPrerequisites>
+      <li>FrAdvancedWastepackAtomizer</li>
+    </researchPrerequisites>
+    <graphicData>
+      <texPath>Things/Building/Misc/WastepackAtomizer</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(1,1)</drawSize>
+      <shadowData>
+        <volume>(1, 0.35, 1)</volume>
+      </shadowData>
+    </graphicData>
+    <building>
+      <buildingTags>
+        <li>Biotech</li>
+      </buildingTags>
+      <ai_chillDestination>false</ai_chillDestination>
+      <wastepackAtomizerBottomGraphic>
+        <texPath>Things/Building/Misc/WastepackAtomizer_BottomLayer</texPath>
+        <graphicClass>Graphic_Multi</graphicClass>
+        <drawSize>(1,1)</drawSize>
+      </wastepackAtomizerBottomGraphic>
+      <wastepackAtomizerWindowGraphic>
+        <texPath>Things/Building/Misc/WastepackAtomizerWindow</texPath>
+        <graphicClass>Graphic_Multi</graphicClass>
+        <drawSize>(1,1)</drawSize>
+      </wastepackAtomizerWindowGraphic>
+      <wastepackAtomizerOperationEffecter>WastepackAtomizer_Operating</wastepackAtomizerOperationEffecter>
+    </building>
+    <costList>
+      <Steel>200</Steel>
+      <Plasteel>200</Plasteel>
+      <NanostructuringChip>1</NanostructuringChip>
+      <ComponentSpacer>4</ComponentSpacer>
+    </costList>
+    <comps>
+      <li Class="CompProperties_Power">
+	<compClass>CompPowerTrader</compClass>
+	<basePowerConsumption>50</basePowerConsumption>
+      </li>
+      <li Class="CompProperties_Atomizer">
+	<thingDef>Wastepack</thingDef>
+	<stackLimit>20</stackLimit>
+	<drawContainedThing>false</drawContainedThing>
+	<ticksPerAtomize>5000</ticksPerAtomize>
+	<resolveEffecter>AtomizerResolve</resolveEffecter>
+        <workingEffecter>WastepackAtomizer_Working</workingEffecter>
+        <materialsAddedSound>WastepackAtomizer_MaterialInserted</materialsAddedSound>
+      </li>
+    </comps>
+  </ThingDef>
+</Defs>    

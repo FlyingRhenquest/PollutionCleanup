@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+
+  <RecipeDef ParentName="LightMechanoidRecipe">
+    <defName>FrImprovedCleansweeper</defName>
+    <label>gestate improved cleansweeper</label>
+    <description>Gestate an improved cleansweeper</description>
+    <researchPrerequisite>FrImprovedCleansweeper</researchPrerequisite>
+    <ingredients Inherit="False">
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+        <count>150</count>
+      </li>
+    </ingredients>
+    <products>
+      <FR_Mech_ImprovedCleansweeper>1</FR_Mech_ImprovedCleansweeper>
+    </products>
+    <descriptionHyperlinks>
+      <ThingDef>FR_Mech_ImprovedCleansweeper</ThingDef>
+    </descriptionHyperlinks>
+  </RecipeDef>
+
+  <RecipeDef ParentName="LightMechanoidRecipe">
+    <defName>FrAdvancedCleansweeper</defName>
+    <label>gestate advanced cleansweeper</label>
+    <description>Gestate an advanced cleansweeper</description>
+    <researchPrerequisite>FrAdvancedCleansweeper</researchPrerequisite>
+    <ingredients Inherit="False">
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+	<count>150</count>
+      </li>
+      <li>	
+	<filter>
+	  <thingDefs>
+	    <li>ComponentIndustrial</li>
+	  </thingDefs>
+	</filter>
+	<count>2</count>
+      </li>
+    </ingredients>
+    <products>
+      <FR_Mech_AdvancedCleansweeper>1</FR_Mech_AdvancedCleansweeper>
+    </products>
+    <descriptionHyperlinks>
+      <ThingDef>FR_Mech_AdvancedCleansweeper</ThingDef>
+    </descriptionHyperlinks>
+  </RecipeDef>
+
+</Defs>

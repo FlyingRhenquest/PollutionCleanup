@@ -1,0 +1,131 @@
+<?xml version="1.0" encoding="utf-8" ?>
+
+<Defs>
+
+    <ThingDef Name="FRMechCleansweeper" ParentName="LightMechanoid">
+      <defName>FR_Mech_Cleansweeper</defName>
+      <label>cleansweeper</label>
+      <description>A light mechanoid designed for cleaning. Lacking a ranged weapon, it can make only weak melee attacks.</description>
+      <race>
+        <mechEnabledWorkTypes>
+          <li>Cleaning</li>
+        </mechEnabledWorkTypes>
+        <lifeStageAges>
+          <li>
+            <def>MechanoidFullyFormed</def>
+            <minAge>0</minAge>
+            <soundWounded>Pawn_Mech_Cleansweeper_Wounded</soundWounded>
+            <soundDeath>Pawn_Mech_Cleansweeper_Death</soundDeath>
+            <soundCall>Pawn_Mech_Cleansweeper_Call</soundCall>
+          </li>
+          <li>
+            <def>MechanoidFullyFormed</def>
+            <minAge>100</minAge>
+            <soundWounded>Pawn_Mech_Cleansweeper_Wounded</soundWounded>
+            <soundDeath>Pawn_Mech_Cleansweeper_Death</soundDeath>
+            <soundCall>Pawn_Mech_Cleansweeper_Call</soundCall>
+          </li>
+        </lifeStageAges>
+        <baseBodySize>0.3</baseBodySize>
+      </race>
+    </ThingDef>
+
+    <PawnKindDef ParentName="NonCombatLightMechanoidKind">
+      <defName>FR_Mech_Cleansweeper</defName>
+      <label>cleansweeper</label>
+      <race>FR_Mech_Cleansweeper</race>
+      <lifeStages>
+        <li>
+          <bodyGraphicData>
+            <texPath>Things/Pawn/Mechanoid/Cleansweeper</texPath>
+            <maskPath>Things/Pawn/Mechanoid/AllegianceOverlays/Mech_Cleansweeper</maskPath>
+            <shaderType>CutoutWithOverlay</shaderType>
+            <graphicClass>Graphic_Multi</graphicClass>
+            <drawSize>1.1</drawSize>
+          </bodyGraphicData>
+        </li>
+        <li>
+          <bodyGraphicData>
+            <texPath>Things/Pawn/Mechanoid/CleansweeperAncient</texPath>
+            <maskPath>Things/Pawn/Mechanoid/AllegianceOverlays/Mech_Cleansweeper</maskPath>
+            <shaderType>CutoutWithOverlay</shaderType>
+            <graphicClass>Graphic_Multi</graphicClass>
+            <drawSize>1.1</drawSize>
+          </bodyGraphicData>
+        </li>
+      </lifeStages>
+    </PawnKindDef>
+  
+  <ThingDef Name = "FRImprovedCleansweeper" ParentName = "FRMechCleansweeper">
+    <defName>FR_Mech_ImprovedCleansweeper</defName>
+    <label>Improved Cleansweeper</label>
+    <description>An improved cleansweeper that can clean more quickly.</description>
+    <statBases>
+      <CleaningSpeed>1.0</CleaningSpeed>
+      <WorkSpeedGlobal>1.0</WorkSpeedGlobal>
+    </statBases>
+  </ThingDef>
+
+  <PawnKindDef ParentName="NonCombatLightMechanoidKind">
+    <defName>FR_Mech_ImprovedCleansweeper</defName>
+    <label>improved cleansweeper</label>
+    <race>FR_Mech_ImprovedCleansweeper</race>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Mechanoid/Cleansweeper</texPath>
+          <maskPath>Things/Pawn/Mechanoid/AllegianceOverlays/Mech_Cleansweeper</maskPath>
+          <shaderType>CutoutWithOverlay</shaderType>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>1.1</drawSize>
+        </bodyGraphicData>
+      </li>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Mechanoid/CleansweeperAncient</texPath>
+          <maskPath>Things/Pawn/Mechanoid/AllegianceOverlays/Mech_Cleansweeper</maskPath>
+          <shaderType>CutoutWithOverlay</shaderType>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>1.1</drawSize>
+        </bodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+
+  <ThingDef Name = "FRAdvancedCleansweeper" ParentName = "FRMechCleansweeper">
+    <defName>FR_Mech_AdvancedCleansweeper</defName>
+    <label>Advanced Cleansweeper</label>
+    <description>An advanced cleaning mech with a greatly improved cleaning speed.</description>
+    <statBases>
+      <CleaningSpeed>2.5</CleaningSpeed>
+      <WorkSpeedGlobal>2.5</WorkSpeedGlobal>
+    </statBases>
+  </ThingDef>
+
+  <PawnKindDef ParentName="NonCombatLightMechanoidKind">
+    <defName>FR_Mech_AdvancedCleansweeper</defName>
+    <label>advanced cleansweeper</label>
+    <race>FR_Mech_AdvancedCleansweeper</race>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Mechanoid/Cleansweeper</texPath>
+          <maskPath>Things/Pawn/Mechanoid/AllegianceOverlays/Mech_Cleansweeper</maskPath>
+          <shaderType>CutoutWithOverlay</shaderType>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>1.5</drawSize>
+        </bodyGraphicData>
+      </li>
+      <li>
+        <bodyGraphicData>
+          <texPath>Things/Pawn/Mechanoid/CleansweeperAncient</texPath>
+          <maskPath>Things/Pawn/Mechanoid/AllegianceOverlays/Mech_Cleansweeper</maskPath>
+          <shaderType>CutoutWithOverlay</shaderType>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>1.5</drawSize>
+        </bodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+  
+</Defs>
