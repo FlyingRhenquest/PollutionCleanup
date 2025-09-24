@@ -58,5 +58,17 @@
       <li>FrImprovedWastepackAtomizer</li>
     </prerequisites>
   </ResearchProjectDef>
-    
+
+  <ResearchProjectDef>
+    <defName>FRImprovedPollutionPump</defName>
+    <label>Improved Pollution Pumps</label>
+    <description>Build an improved pollution pump.</description>
+    <baseCost>1000</baseCost>
+    <researchViewX>10</researchViewX>
+    <researchViewY>7</researchViewY>
+    <prerequisites>
+      <li>Electricity</li>
+    </prerequisites>
+  </ResearchProjectDef>
+  
 </Defs>

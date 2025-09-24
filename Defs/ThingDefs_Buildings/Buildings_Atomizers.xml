@@ -4,6 +4,7 @@
   <ThingDef Name="FRWastepackAtomizer" ParentName="BuildingBase">
     <defName>FRWastepackAtomizer</defName>
     <label>wastepack atomizer</label>
+    <techLevel>Spacer</techLevel>
     <description>A glittertech device that deconstructs toxic wastepacks into inert gases using advanced molecular processes. The process requires considerable amounts of power.</description>
     <thingClass>Building_WastepackAtomizer</thingClass>
     <drawerType>MapMeshAndRealTime</drawerType>
@@ -63,8 +64,9 @@
   </ThingDef>
 
   <ThingDef Name="FRBuildingImprovedWastepackAtomizer" ParentName="FRWastepackAtomizer">
-    <defName>FRImprovedWastepackAtomizer></defName>
+    <defName>FRImprovedWastepackAtomizer</defName>
     <label>Improved Wastepack Atomizer</label>
+    <techLevel>Spacer</techLevel>
     <description>An improved wastepack atomizer with a lower power draw and a faster atomization time.</description>
     <thingClass>Building_WastepackAtomizer</thingClass>
     <costList>
@@ -95,9 +97,10 @@
   </ThingDef>
 
   <ThingDef name="FRBuildingAdvancedWastepackAtomizer" ParentName="FRWastepackAtomizer">
-    <defName>FRAdvancedWastepackAtomizer></defName>
+    <defName>FRAdvancedWastepackAtomizer</defName>
     <size>(1,1)</size>
     <label>Advanced Wastepack Atomizer</label>
+    <techLevel>Spacer</techLevel>
     <description>An advanced wastepack atomizer with a smaller footprint, much lower power draw and a much faster atomization time.</description>
     <thingClass>Building_WastepackAtomizer</thingClass>
     <researchPrerequisites>

@@ -3,8 +3,9 @@
 <Defs>
 
     <ThingDef Name="FRMechCleansweeper" ParentName="LightMechanoid">
-      <defName>FR_Mech_Cleansweeper</defName>
+      <defName>FR_Mech_Cleansweeper</defName>      
       <label>cleansweeper</label>
+      <techLevel>Industrial</techLevel>
       <description>A light mechanoid designed for cleaning. Lacking a ranged weapon, it can make only weak melee attacks.</description>
       <race>
         <mechEnabledWorkTypes>
@@ -59,6 +60,7 @@
   <ThingDef Name = "FRImprovedCleansweeper" ParentName = "FRMechCleansweeper">
     <defName>FR_Mech_ImprovedCleansweeper</defName>
     <label>Improved Cleansweeper</label>
+    <techLevel>Industrial</techLevel>
     <description>An improved cleansweeper that can clean more quickly.</description>
     <statBases>
       <CleaningSpeed>1.0</CleaningSpeed>
@@ -95,6 +97,7 @@
   <ThingDef Name = "FRAdvancedCleansweeper" ParentName = "FRMechCleansweeper">
     <defName>FR_Mech_AdvancedCleansweeper</defName>
     <label>Advanced Cleansweeper</label>
+    <techLevel>Industrial</techLevel>	  
     <description>An advanced cleaning mech with a greatly improved cleaning speed.</description>
     <statBases>
       <CleaningSpeed>2.5</CleaningSpeed>
